@@ -1,0 +1,14 @@
+
+////GET http://localhost:3000/products/2
+
+
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "pname": "Laptop",
+  "price": 1200
+}
+
+
+
